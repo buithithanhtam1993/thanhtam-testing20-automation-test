@@ -16,6 +16,7 @@ public class Main {
 //        for(int i = 1; i <=5 0; i++) {}
 //        tạo function cho bài 1
         inSo1Den50();
+        tongSoChanTu1Den100();
 
     }
     public static void inSo1Den50(){
@@ -23,5 +24,14 @@ public class Main {
         for (int i = 1; i <= 50; i++) {
             System.out.println(i);
         }
+    }
+
+//    bài2: tính tổng các số chẵn từ 1 đến 100
+    public static void tongSoChanTu1Den100() {
+        int sum = 0;
+        for (int i = 2; i <= 100; i += 2) {
+            sum += i;
+        }
+        System.out.println("Tổng số chẵn 1 đến 100: " + sum);
     }
 }
