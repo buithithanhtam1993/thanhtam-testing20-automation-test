@@ -63,6 +63,45 @@ public class Main {
 //        tang gia tri num7 sau do moi gan cho num8
         System.out.println(num7);
         System.out.println(num8);
+//        phep toan logic
+        int expected = 200;
+        int actual = 404;
+        boolean result2 = expected == actual; // false
+        boolean result3 = expected != actual; // true
+//        luu y: cac phep toan so sanh luon di lien condition statement va toan tu ba ngoi (ban rut gon cua if else)
+//        noi nhieu dieu kien: &&. ||
+//        ! : phu dinh: thuong dung lam gon code
+//        if (expected == false)=> if( !expected)
+//        if-else statement
+//        bai1: kiem tra tinh chan le cua so nguyen
+        int soNguyen = 10;
+//        so chan la so chia het cho 2 => (if soNguyen % 2 == 0)
+//        so le la so khong chia het cho 2 => (soNguyen % 2 != 0) hoac (soNguyen % 2 == 1)
+        if (soNguyen % 2 == 0) {
+            System.out.println("so " + soNguyen + " la so chan");
+        } else { System.out.println("so " + soNguyen + " la so le");
+        }
+//        bai 2: xep loai hoc luc cua hoc sinh dua vao diem trung binh
+//        9 <= diemTrungBinh <= 10 : xuat sac
+//        8 <= diemTrungBinh < 9 : Gioi
+//        6.5 <= diemTrungBinh < 8 : kha
+//        5 <= diemTrungBinh < 6.5 : trung binh
+//        diemTrungBinh < 5 : yeu
+        double diemTrungBinh = 7.5;
+//        cach1: If...else if...else
+//        TH1: 9 -> 10: Java khong ho tro viet kieu 9 <=diemTrungBinh<=10, nen phai tach thanh 2 dieu kien va dung &&
+        if (9 <= diemTrungBinh && diemTrungBinh <=10) {
+            System.out.println("Xuat sac");
+        } else if (8 <= diemTrungBinh && diemTrungBinh < 9) {
+            System.out.println("Gioi");
+        } else if (6.5 <= diemTrungBinh && diemTrungBinh <8) {
+            System.out.println("Kha");
+        } else if (5 <= diemTrungBinh && diemTrungBinh < 6.5){
+            System.out.println("Trung Binh");
+        } else {
+            System.out.println("Yeu");
+        }
+//        Cach2: Switch case
 
     }
 
