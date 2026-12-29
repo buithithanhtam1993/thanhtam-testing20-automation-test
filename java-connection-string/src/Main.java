@@ -1,7 +1,4 @@
-import java.util.ArrayList;
-import java.util.Collection;
-import java.util.Collections;
-import java.util.List;
+import java.util.*;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
@@ -52,5 +49,31 @@ public class Main {
         List<Integer> copyarr = list.stream(). sorted(). toList();
         System.out.println("Mang goc la" + list);
         System.out.println("Mang sau khi sort" + copyarr);
+
+//        xu li chuoi
+//        String: khong the sua du lieu
+//        StringBuilder: co the sua du lieu
+        StringBuilder sb = new StringBuilder("Hello World");
+        System.out.println(sb.length());//dem ki tu
+        System.out.println(sb.charAt(0));//lay ki tu thu 0 trong chuoi
+        System.out.println(sb.substring(0, 5));// cat chuoi, lay chuoi tu vi tri 0 den 4 (5 ki tu)
+//        tham so1: index bat dau tu ki tu
+//        tham so2: lay bao nhieu ki tu
+//        luu y: neu k truyen tham so thu2 thi se lay tu index den het
+        System.out.println(sb.substring(0));
+        System.out.println(sb.substring(6));
+
+//        in hoa, in thuong => convert to string
+        String str = sb.toString();
+        System.out.println(str.toUpperCase());
+        System.out.println(str.toLowerCase());
+
+//        so sanh chuoi:
+//        equals: phan biet hoa thuong
+//        equalsEgnoreCase: khong phan biet hoa thuong
+//        =>  trong automationtest dung kha nhieu, dung trong truong hop test nhieu data
+        System.out.println(str.equalsIgnoreCase("hello world"));
+        System.out.println(str.equals("hello world"));
+
     }
 }
