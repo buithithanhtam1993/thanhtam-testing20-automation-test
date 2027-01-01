@@ -103,6 +103,63 @@ public class Main {
         }
 //        Cach2: Switch case
 
+        String browser = "chrome";
+        switch (browser)  {
+            case "chrome":
+                System.out.println("Mời bạn dùng trình duyệt chrome");
+                break;
+            case "firefox":
+                System.out.println("Mời bạn dùng trình duyệt firefox");
+                break;
+            default:
+                System.out.println("Mời bạn dùng trình duyệt khác");
+        }
+
+//        bai3: tìm số lớn nhất trong 3 số nguyên
+        int số1 = 5;
+        int số2 = 2;
+        int số3 = 10;
+        int maximum = số1;
+        if ( số2 > maximum) {
+            maximum = số2;
+        }
+        if (số3 > maximum) {
+            maximum = số3;
+        }
+        System.out.println("số"  +  maximum + "là số lớn nhất");
+
     }
+//    viet ham
+//    bai1: kiểm tra tính chẵn lẻ của số nguyên
+//    input- output- process
+//    input: soNguyen
+//    output:
+//    - true/fail: boolean,.....
+//    - chỉ có thông báo k cần tính toán gì phía sau cả thì dùng void
+//    process
+//    if (soNguyen % 2 == 0)=> số chẵn
+//    ngược lai là số
+    public static void kiemTraChanLe (int soNguyen) {
+        if (soNguyen % 2 == 0) {
+            System.out.println( "Số này là số chẵn");
+        } else {
+            System.out.println(" Số này là số lẻ");
+        }
+//        sau đó gọi hàm phía bên hàm trên, viết như thê này : kiemTraChanLe(soNguyen);
+//        không phải kiểu void thì các kiểu khác phải có: return(...);
+//        Switch case
+                String browser = "chrome";
+        switch (browser)  {
+            case "chrome":
+                System.out.println("Mời bạn dùng trình duyệt chrome");
+                break;
+            case "firefox":
+                System.out.println("Mời bạn dùng trình duyệt firefox");
+                break;
+            default:
+                System.out.println("Mời bạn dùng trình duyệt khác");
+        }
+    }
+
 
 }
